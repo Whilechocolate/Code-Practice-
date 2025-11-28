@@ -1,0 +1,34 @@
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char name[50]; 
+    char fathername[50];
+
+    while (1) {     
+        printf("请输入刘浩：");
+        scanf("%49s", name); 
+
+        if (strcmp(name, "刘浩") == 0) {
+            printf("他是一个好儿子，好同学，好员工，好父亲，是西电唯一的直男\n");
+            break;
+        } else {
+            printf("不准输什么乱七八糟的\n");  
+          
+        }
+    }
+ while (1) {     
+        printf("请输入刘文军");
+        scanf("%49s",fathername); 
+
+        if (strcmp(fathername, "刘文军") == 0) {
+            printf("他是刘浩生产厂家\n");
+            break;
+        } else {
+            printf("不准输什么乱七八糟的\n");  
+          
+        }
+    }
+
+    return 0;
+}
